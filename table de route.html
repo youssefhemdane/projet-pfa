@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link id="modif-style" rel="stylesheet" href="modif.css">
+    <link id="bton-style" rel="stylesheet" href="bton.css">
+    <link id="select-style" rel="stylesheet" href="select.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/i18next/21.0.0/i18next.min.js"></script>
+</head>
+<body>
+    <body class="french">
+    <div class="select-wrapper" style="margin-top: 50px; "></div>
+  <select id="languageSelect" onchange="changeLanguage(this.value)"  class="language-select" >
+        <option value="fr">Français</option>
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+    </select>
+    </div>
+    <br>
+  
+    <button id="changeTheme"> <i id="themeIcon" class="fa-solid fa-moon" ></i> </button>
+  
+   <h3 data-i18n="title_2">transport on tunis</h3>
+   <div class="cont-img">
+  <img src="logo.png" alt="Logo" class="logo">
+</div>
+    <table>
+        <thead>
+            <tr>
+                <th>Route</th>
+                <th>départ</th>
+                <th>arrivée</th>
+                <th>transport</th>
+                <th>statut</th>
+                <th>modifier</th>
+                <th>supprimer</th>
+                <th>détaille</th>
+            </tr>
+        </thead>
+        
+        <tr>
+            <td>Tunis</td>
+            <td>150</td>
+            <td>200</td>
+            <td>métro</td>
+            <td>active</td>
+            <td><a href="update route.html">modifier</a></td>
+            <td><a href="supprimer.html">supprimer</a></td>
+            <td><a href="détaille.html">détaille</a></td>
+        </tr>
+       
+    </table>
+<script src="img.js"></script>
+<script src="lighdark.js"></script>
+</body>
+</html>

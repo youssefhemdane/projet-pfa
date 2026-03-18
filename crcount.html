@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link id="test" rel="stylesheet" href="test.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/i18next/21.0.0/i18next.min.js"></script>
+    <link rel="stylesheet" href="validationform.css">
+    <link id="select-style" rel="stylesheet" href="select.css">
+    <link id="error-style" rel="stylesheet" href="erroe.css">
+    <link id="form1-style" rel="stylesheet" href="form1.css">
+    <link id="nav-style" rel="stylesheet" href="nav2.css">
+    
+</head>
+<body class="french">
+<button class="menu-toggle"  onclick="toggleMenueee('mySubMenu', this)">☰</button>
+<div class="sidebar">
+  <h2 class="supp" data-i18n="admin_panel_title">👨‍💼 لوحة التحكم</h2>
+
+  <!-- Participants -->
+  <div class="menu-group group1" onclick="toggleMenueee('participantsMenu', this)">
+    <span><i class="fas fa-users"></i> <span class="supp" data-i18n="participants">المشاركون</span></span>
+    <h3 class="menu-label"  data-i18n="participants">المشاركون</h3>
+    <i class="fas fa-chevron-right arrow"></i>
+    <svg class="menu-outline" viewBox="0 0 235 48" preserveAspectRatio="none">
+      <rect class="menu-rect" x="0" y="0" width="235" height="48" pathLength="100" />
+    </svg>
+  </div>
+  <div id="participantsMenu" class="submenu">
+    <a href="modification1.php"><i class="fas fa-user-edit"></i> <span class="supp" data-i18n="modifier_supprimer">تعديل وحذف</span></a>
+    <a href="index1.php"><i class="fas fa-user-plus"></i> <span class="supp" data-i18n="ajouter">إضافة</span></a>
+    <a href="tesexcel.php"><i class="fas fa-file-excel"></i> <span class="supp" data-i18n="export_excel">تصدير</span></a>
+  </div>
+
+  <!-- Cycles -->
+  <div class="menu-group group2" onclick="toggleMenueee('cyclesMenu', this)">
+    <span><i class="fas fa-sync-alt"></i> <span class="supp" data-i18n="cycles">الدورات</span></span>
+    <h3 class="menu-label"   data-i18n="cycles">الدورات</h3>
+    <i class="fas fa-chevron-right arrow"></i>
+    <svg class="menu-outline" viewBox="0 0 235 48" preserveAspectRatio="none">
+      <rect class="menu-rect" x="0" y="0" width="235" height="48" pathLength="100" />
+    </svg>
+  </div>
+  <div id="cyclesMenu" class="submenu">
+    <a href="gererinformation.php"><i class="fas fa-user-edit"></i><span class="supp" data-i18n="modifier_supprimer">تعديل وحذف</span></a>
+    <a href="cycle.php"><i class="fas fa-user-plus"></i><span class="supp" data-i18n="ajouter">إضافة</span></a>
+    <a href="importcycle.php"><i class="fas fa-file-excel"></i> <span class="supp" data-i18n="export_excel">تصدير</span></a>
+  </div>
+
+  <!-- Admin -->
+  <div class="menu-group group3" onclick="toggleMenueee('Adminmenu', this)">
+    <span><i class="fas fa-user-cog"></i> <span class="supp" data-i18n="admin">مشرف</span></span>
+    <h3 class="menu-label"  data-i18n="admin">مشرف</h3>
+    <i class="fas fa-chevron-right arrow"></i>
+    <svg class="menu-outline" viewBox="0 0 235 48" preserveAspectRatio="none">
+      <rect class="menu-rect" x="0" y="0" width="235" height="48" pathLength="100" />
+    </svg>
+  </div>
+  <div id="Adminmenu" class="submenu">
+    <a href="login1.php"><i class="fas fa-user-shield"></i> <span class="supp" data-i18n="gerer_admin">إدارة المشرف</span></a>
+  </div>
+
+  <!-- Autres -->
+  <div class="menu-group group4" onclick="toggleMenueee('autresMenu', this)">
+    <span><i class="fas fa-cogs"></i> <span class="supp" data-i18n="autres">أخرى</span></span>
+    <h3 class="menu-label"   data-i18n="autres">أخرى</h3>
+    <i class="fas fa-chevron-right arrow"></i>
+    <svg class="menu-outline" viewBox="0 0 235 48" preserveAspectRatio="none">
+      <rect class="menu-rect" x="0" y="0" width="235" height="48" pathLength="100" />
+    </svg>
+  </div>
+  <div id="autresMenu" class="submenu">
+    <a href="logout.php" class="logout"><i class="fas fa-sign-out-alt"></i> <span class="supp" data-i18n="logout">تسجيل الخروج</span></a>
+    
+  </div>
+</div>
+
+
+  <body class="french">
+  <div class="select-wrapper"></div>
+  <select id="languageSelect" onchange="changeLanguage(this.value)" class="language-select" >
+        <option value="fr">Français</option>
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+    </select>
+    </div>
+    <button id="changeTheme"> <i id="themeIcon" class="fa-solid fa-moon"></i> </button>
+  
+   <h3 data-i18n="title_2">transport on tunis</h3>
+   <div class="cont-img">
+  <img src="logo.png" alt="Logo" class="logo">
+</div>
+
+
+  <form method="post"  class="card" action="login1.php" id="loginForm">
+    <div class="bg">
+      <h4 data-i18n="label_nom">Nom et Prénom</h4>
+      <input type="text" name="nom_prenom" id="nompr" required>
+      <div class="error-message" id="error-nompr"></div>
+      
+
+      <h4 data-i18n="label_mail">Email</h4>
+      <input type="text" name="mail" id="mail" required>
+      <div class="error-message" id="error-mail"></div>
+
+      <h4 data-i18n="label_numtel">Numéro de téléphone</h4>
+      <input type="text" name="numtel" id="numtel" required>
+      <div class="error-message" id="error-numtel"></div>
+
+      <h4 data-i18n="label_address">Address</h4>
+      <input type="text" name="address" id="address" required>
+      <div class="error-message" id="error-address"></div>
+
+      <h4 data-i18n="label_ville">Ville</h4>
+      <input type="text" name="ville" id="ville" required>
+      <div class="error-message" id="error-ville"></div>
+      <button type="submit" data-text="تسجيل"  class="submit" data-i18n="submit_btn">envoiyer</button>
+      </div>
+  </div>
+  <div class="blob"></div>
+  </form>
+
+  
+<script src="validinsert.js"></script>
+<script src="translate.js"></script>
+<script src="lighdark.js"></script>
+<script src="nav.js"></script>
+<script src="img.js"></script>
+
+  
+
+</body>
+</html>
