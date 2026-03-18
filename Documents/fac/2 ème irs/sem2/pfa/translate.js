@@ -1,0 +1,132 @@
+// Initialisation des traductions
+        i18next.init({
+            lng: 'fr', // langue par défaut
+            resources: {
+                fr: {
+                     translation:
+                        { page_title: "Formulaire de connexion",
+                        title_1: "transtut",
+                        title_2: "transport on tunise",
+                        label_username: "Nom d'utilisateur",
+                        label_password: "Mot de passe",
+                        label_nom : "Nom et prénom",
+                        label_mail : "Email",
+                        label_numtel : "Numéro de téléphone",
+                        label_address : "Address",
+                        label_ville : "Ville",
+                        invalid_name: "Nom invalide",
+                        invalid_numtel: "Numéro invalide",
+                        invalid_mail: "Email invalide",
+                        invalid_ville: "Ville invalide",
+                        invalid_address: "Adresse invalide",
+                        submit_btn: "Entrée",
+                        
+                        alert_username: "⚠️ Le nom doit contenir uniquement des lettres (au moins 3) et être alphanumérique.",
+                        alert_password: "⚠️ Le mot de passe doit contenir au moins 8 caractères, avec majuscule, minuscule, chiffre et caractère spécial, sans espace." 
+                    
+                    } 
+                    },
+                en: {
+                     translation: {
+                         page_title: "Login Form",
+                         title_1: "transtut",
+                         title_2: "transport in tunisia",
+                         label_username: "Username",
+                         label_password: "Password",
+                            label_nom : "Name and surname",
+                            label_mail : "Email",
+                            label_numtel : "Phone number",
+                            label_address : "Address",
+                            label_ville : "City",
+                            invalid_name: "Invalid name",
+                            invalid_numtel: "Invalid phone number",
+                            invalid_mail: "Invalid email",
+                            invalid_ville: "Invalid city",
+                            invalid_address: "Invalid address",
+                         submit_btn: "Login",
+
+                         alert_username: "⚠️ Username must be at least 3 characters long and alphanumeric.",
+                         alert_password: "⚠️ Password must be at least 8 characters long, with uppercase, lowercase, number and special character, no spaces."} 
+                        },
+                ar: {
+                     translation: {
+                            page_title: "نموذج تسجيل الدخول",
+                            title_1: "transtut",
+                            title_2: "النقل في تونس",
+                            label_username: "اسم المستخدم",
+                            label_password: "كلمة المرور",
+                            label_nom : "الاسم واللقب",
+                            label_mail : "البريد الإلكتروني",
+                            label_numtel : "رقم الهاتف",
+                            label_address : "العنوان",
+                            label_ville : "المدينة",
+                            invalid_name: "اسم غير صالح",
+                            invalid_numtel: "رقم هاتف غير صالح",
+                            invalid_mail: "بريد إلكتروني غير صالح",
+                            invalid_ville: "مدينة غير صالحة",
+                            invalid_address: "عنوان غير صالح",
+                            invalid_numtel: "رقم هاتف غير صالح",
+                            submit_btn: "دخول",
+                            alert_username: "⚠️ يجب أن يحتوي الاسم على 3 أحرف على الأقل ويكون أبجديًا.",
+                            alert_password: "⚠️ يجب أن تحتوي كلمة المرور على 8 أحرف على الأقل، بحرف كبير وصغير ورقم ورمز خاص، بدون فراغ."} 
+                        }
+            }
+        }, function(err, t) {
+            if (err) return console.error(err);
+            updateContent();
+            // Synchroniser le select avec la langue courante
+            document.getElementById('languageSelect').value = i18next.language;
+        });
+
+        // ── Mise à jour du contenu + direction ───────────────────────────
+        function updateContent() {
+            const lang = i18next.language;
+
+            // Traduction des éléments data-i18n
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (el.tagName.toLowerCase() === 'title') {
+                    document.title = i18next.t(key);
+                } else {
+                    el.textContent = i18next.t(key);   // ← plus sûr que innerHTML ici
+                }
+            });
+
+            // Traduction spécifique du bouton (value)
+            const submitBtn = document.getElementById('checkButton');
+            if (submitBtn) {
+                submitBtn.value = i18next.t('submit_btn');
+            }
+
+            // Direction du texte
+            if (lang === 'ar') {
+                document.body.dir = 'rtl';
+                document.body.style.textAlign = 'right';
+            } else {
+                document.body.dir = 'ltr';
+                document.body.style.textAlign = 'left';
+            }
+        }
+
+        // ── Changement de langue ────────────────────────────────────────
+        function changeLanguage(lang) {
+            i18next.changeLanguage(lang, (err, t) => {
+                if (err) return console.error(err);
+                updateContent();
+            });
+        }
+
+
+
+        function applyTranslations() {
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (el.tagName === 'OPTION') {
+            el.textContent = i18next.t(key);
+        } else {
+            el.textContent = i18next.t(key);
+        }
+    });
+}
+
+        
