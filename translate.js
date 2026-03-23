@@ -20,7 +20,24 @@
                         invalid_ville: "Ville invalide",
                         invalid_address: "Adresse invalide",
                         submit_btn: "Entrée",
-                        
+                        claim_type: "type de réclamation",
+                        transport_type: "type de transport",
+                        city: "ville",
+                        claim_date: "date de réclamation",
+                        declarant_number: "numéro de personne déclarer",
+                        modify: "modifier",
+                        delete: "supprimer",
+                        status: "état",
+                        admin: "admin",
+                        user: "user",
+                        claimed: "Traitée",
+                        pending: "En attente",
+                        route: "Route",
+                        departure: "départ",
+                        arrival: "arrivée",
+                        transport: "transport",
+                        details: "détaille",
+
                         alert_username: "⚠️ Le nom doit contenir uniquement des lettres (au moins 3) et être alphanumérique.",
                         alert_password: "⚠️ Le mot de passe doit contenir au moins 8 caractères, avec majuscule, minuscule, chiffre et caractère spécial, sans espace." 
                     
@@ -44,6 +61,25 @@
                             invalid_ville: "Invalid city",
                             invalid_address: "Invalid address",
                          submit_btn: "Login",
+                         claim_type: "Claim Type",
+                         transport_type: "Transport Type",
+                         city: "City",
+                         claim_date: "Claim Date",
+                         declarant_number: "Declarant Number",
+                         modify: "Modify",
+                         delete: "Delete",
+                         status: "Status",
+                            admin: "admin",
+                            user: "user",
+                            claimed: "Claimed",
+                            pending: "Pending",
+                            route: "Route",
+                            departure: "Departure",
+                            arrival: "Arrival",
+                            transport: "Transport",
+                            details: "Details",
+
+
 
                          alert_username: "⚠️ Username must be at least 3 characters long and alphanumeric.",
                          alert_password: "⚠️ Password must be at least 8 characters long, with uppercase, lowercase, number and special character, no spaces."} 
@@ -67,6 +103,27 @@
                             invalid_address: "عنوان غير صالح",
                             invalid_numtel: "رقم هاتف غير صالح",
                             submit_btn: "دخول",
+                            claim_type: "نوع الشكوى",
+                            transport_type: "نوع النقل",
+                            city: "المدينة",
+                            claim_date: "تاريخ الشكوى",
+                            declarant_number: "رقم المُعلن",
+                            modify: "تعديل",
+                            delete: "حذف",
+                            status: "الحالة",
+                            route: "المسار",
+                            departure: "الانطلاق",
+                            arrival: "الوصول",
+                            transport: "النقل",
+                            details: "التفاصيل",
+
+
+                                admin: "مدير",
+                                user: "مستخدم",
+                                claimed: " معالجة",
+                                pending: "في الانتظار",
+
+
                             alert_username: "⚠️ يجب أن يحتوي الاسم على 3 أحرف على الأقل ويكون أبجديًا.",
                             alert_password: "⚠️ يجب أن تحتوي كلمة المرور على 8 أحرف على الأقل، بحرف كبير وصغير ورقم ورمز خاص، بدون فراغ."} 
                         }

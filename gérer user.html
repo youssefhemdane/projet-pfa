@@ -30,14 +30,14 @@
     <table>
         <thead>
             <tr>
-                <th>nom et prénom</th>
-                <th>email</th>
-                <th>numéro téléphone</th>
-                <th>address</th>
-                <th>ville</th>
-                <th>modifier</th>
-                <th>supprimer</th>
-                <th>statut</th>
+                <th data-i18n="label_nom">nom et prénom</th>
+                <th data-i18n="label_mail">email</th>
+                <th data-i18n="label_numtel">numéro téléphone</th>
+                <th data-i18n="label_address">address</th>
+                <th data-i18n="label_ville">ville</th>
+                <th data-i18n="modify">modifier</th>
+                <th data-i18n="delete">supprimer</th>
+                <th data-i18n="status">statut</th>
             </tr>
         </thead>
         
@@ -47,16 +47,17 @@
             <td>200</td>
             <td>métro</td>
             <td>active</td>
-            <td><a href="update route.html">modifier</a></td>
-            <td><a href="supprimer.html">supprimer</a></td>
-            <td><select>
-                <option value="active">admin</option>
-                <option value="inactive">user</option>
+            <td><a href="update user.html" data-i18n="modify" >modifier</a></td>
+            <td><a href="supprimer.html" data-i18n="delete" >supprimer</a></td>
+            <td><select id="languageSelect" style="width: 130px;"  class="language-select" >
+                <option value="active" data-i18n="admin">admin</option>
+                <option value="inactive" data-i18n="user">user</option>
             </select></td>
         </tr>
        
     </table>
 <script src="img.js"></script>
 <script src="lighdark.js"></script>
+<script src="translate.js"></script>
 </body>
 </html>

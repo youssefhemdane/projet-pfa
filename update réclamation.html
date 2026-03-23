@@ -30,25 +30,26 @@
       <input type="hidden" name="id" value="">
       <table>
         <tr>
-          <td>type de réclamation</td>
+          <td data-i18n="claim_type">type de réclamation</td>
           <td><input type="text" name="Route" value=""></td>
         </tr>
         <tr>
-          <td>type de transport</td>
+          <td data-i18n="transport_type">type de transport</td>
           <td><input type="text" name="départ" value=""></td>
         </tr>
         <tr>
-          <td>ville</td>
-          <td><select>
-                <option value="active">Traitée</option>
-                <option value="inactive">En attente</option>
+          <td data-i18n="city">ville</td>
+          <td><select   id="languageSelect" style="width: 130px;"  class="language-select"  >
+                <option value="active" data-i18n="claimed">Traitée</option>
+                <option value="inactive" data-i18n="pending">En attente</option>
             </select></td>
         </tr>
         
       </table>
-      <input type="submit" value="Modifier">
+      <input type="submit" value="Modifier" data-i18n="modify">
     </form>
     <script src="img.js"></script>
     <script src="lighdark.js"></script>
+    <script src="translate.js"></script>
 </body>
 </html>
