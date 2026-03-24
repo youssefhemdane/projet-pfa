@@ -38,6 +38,23 @@
                         transport: "transport",
                         details: "détaille",
 
+                        admin_panel_title: "👨‍💼 panneau administrateur",
+
+                        user: "utilisateur",
+                        modifier_supprimer: "modifier / supprimer",
+                        ajouter: "ajouter",
+                        export_excel: "exporter en Excel",
+
+                        reclamation: "réclamation",
+
+                        route: "route",
+                        "ajout route": "ajouter une route",
+                        "gérer route": "gérer les routes",
+
+                        autres: "autres",
+                        logout: "se déconnecter",
+                        home: "accueil",
+
                         alert_username: "⚠️ Le nom doit contenir uniquement des lettres (au moins 3) et être alphanumérique.",
                         alert_password: "⚠️ Le mot de passe doit contenir au moins 8 caractères, avec majuscule, minuscule, chiffre et caractère spécial, sans espace." 
                     
@@ -78,6 +95,24 @@
                             arrival: "Arrival",
                             transport: "Transport",
                             details: "Details",
+
+
+                            admin_panel_title: "👨‍💼 admin panel",
+
+                            user: "user",
+                            modifier_supprimer: "edit / delete",
+                            ajouter: "add",
+                            export_excel: "export to Excel",
+
+                            reclamation: "complaint",
+
+                            route: "route",
+                            "ajout route": "add route",
+                            "gérer route": "manage routes",
+
+                            autres: "others",
+                            logout: "logout",
+                            home: "home"        ,
 
 
 
@@ -122,6 +157,27 @@
                                 user: "مستخدم",
                                 claimed: " معالجة",
                                 pending: "في الانتظار",
+
+
+
+
+
+                                admin_panel_title: "👨‍💼 لوحة الإدارة",
+
+    user: "المستخدم",
+    modifier_supprimer: "تعديل / حذف",
+    ajouter: "إضافة",
+    export_excel: "تصدير إلى Excel",
+
+    reclamation: "شكوى",
+
+    route: "طريق",
+    "ajout route": "إضافة طريق",
+    "gérer route": "إدارة الطرق",
+
+    autres: "أخرى",
+    logout: "تسجيل الخروج",
+    home: "الرئيسية"        ,
 
 
                             alert_username: "⚠️ يجب أن يحتوي الاسم على 3 أحرف على الأقل ويكون أبجديًا.",

@@ -17,62 +17,64 @@
 <body class="french">
 <button class="menu-toggle"  onclick="toggleMenueee('mySubMenu', this)">☰</button>
 <div class="sidebar">
-  <h2 class="supp" data-i18n="admin_panel_title">👨‍💼 لوحة التحكم</h2>
+  <h2 class="supp" data-i18n="admin_panel_title">👨‍💼 admin panel</h2>
 
   <!-- Participants -->
   <div class="menu-group group1" onclick="toggleMenueee('participantsMenu', this)">
-    <span><i class="fas fa-users"></i> <span class="supp" data-i18n="participants">المشاركون</span></span>
-    <h3 class="menu-label"  data-i18n="participants">المشاركون</h3>
+    <span><i class="fas fa-users"></i> <span class="supp" data-i18n="user">user</span></span>
+    <h3 class="menu-label"  data-i18n="user">user</h3>
     <i class="fas fa-chevron-right arrow"></i>
     <svg class="menu-outline" viewBox="0 0 235 48" preserveAspectRatio="none">
       <rect class="menu-rect" x="0" y="0" width="235" height="48" pathLength="100" />
     </svg>
   </div>
   <div id="participantsMenu" class="submenu">
-    <a href="modification1.php"><i class="fas fa-user-edit"></i> <span class="supp" data-i18n="modifier_supprimer">تعديل وحذف</span></a>
-    <a href="index1.php"><i class="fas fa-user-plus"></i> <span class="supp" data-i18n="ajouter">إضافة</span></a>
-    <a href="tesexcel.php"><i class="fas fa-file-excel"></i> <span class="supp" data-i18n="export_excel">تصدير</span></a>
+    <a href="gérer user.html"><i class="fas fa-user-edit"></i> <span class="supp" data-i18n="modifier_supprimer">modifier_supprimer</span></a>
+    <a href="crcount.html"><i class="fas fa-user-plus"></i> <span class="supp" data-i18n="ajouter">ajouter</span></a>
+    <a href="tesexcel.php"><i class="fas fa-file-excel"></i> <span class="supp" data-i18n="export_excel">export_excel</span></a>
   </div>
 
   <!-- Cycles -->
   <div class="menu-group group2" onclick="toggleMenueee('cyclesMenu', this)">
-    <span><i class="fas fa-sync-alt"></i> <span class="supp" data-i18n="cycles">الدورات</span></span>
-    <h3 class="menu-label"   data-i18n="cycles">الدورات</h3>
+    <span><i class="fas fa-sync-alt"></i> <span class="supp" data-i18n="reclamation">reclamation</span></span>
+    <h3 class="menu-label"   data-i18n="reclamation">reclamation</h3>
     <i class="fas fa-chevron-right arrow"></i>
     <svg class="menu-outline" viewBox="0 0 235 48" preserveAspectRatio="none">
       <rect class="menu-rect" x="0" y="0" width="235" height="48" pathLength="100" />
     </svg>
   </div>
   <div id="cyclesMenu" class="submenu">
-    <a href="gererinformation.php"><i class="fas fa-user-edit"></i><span class="supp" data-i18n="modifier_supprimer">تعديل وحذف</span></a>
-    <a href="cycle.php"><i class="fas fa-user-plus"></i><span class="supp" data-i18n="ajouter">إضافة</span></a>
-    <a href="importcycle.php"><i class="fas fa-file-excel"></i> <span class="supp" data-i18n="export_excel">تصدير</span></a>
+    <a href="gérer réclamation.html"><i class="fas fa-user-edit"></i><span class="supp" data-i18n="modifier_supprimer">modifier_supprimer</span></a>
+    <a href="reclamation.html"><i class="fas fa-user-plus"></i><span class="supp" data-i18n="ajouter">ajouter</span></a>
+    <a href="importcycle.php"><i class="fas fa-file-excel"></i> <span class="supp" data-i18n="export_excel">export_excel</span></a>
   </div>
 
   <!-- Admin -->
   <div class="menu-group group3" onclick="toggleMenueee('Adminmenu', this)">
-    <span><i class="fas fa-user-cog"></i> <span class="supp" data-i18n="admin">مشرف</span></span>
-    <h3 class="menu-label"  data-i18n="admin">مشرف</h3>
+    <span><i class="fa-solid fa-road"></i> <span class="supp" data-i18n="route">route</span></span>
+    <h3 class="menu-label"  data-i18n="route">route</h3>
     <i class="fas fa-chevron-right arrow"></i>
     <svg class="menu-outline" viewBox="0 0 235 48" preserveAspectRatio="none">
       <rect class="menu-rect" x="0" y="0" width="235" height="48" pathLength="100" />
     </svg>
   </div>
   <div id="Adminmenu" class="submenu">
-    <a href="login1.php"><i class="fas fa-user-shield"></i> <span class="supp" data-i18n="gerer_admin">إدارة المشرف</span></a>
+    <a href="crroute.html"><i class="fa-solid fa-plus"></i> <span class="supp" data-i18n="ajout route">ajout route</span></a>
+    <a href="table de route.html"><i class="fa-solid fa-road"></i> <span class="supp" data-i18n="gérer route">gérer route</span></a>
   </div>
 
   <!-- Autres -->
   <div class="menu-group group4" onclick="toggleMenueee('autresMenu', this)">
-    <span><i class="fas fa-cogs"></i> <span class="supp" data-i18n="autres">أخرى</span></span>
-    <h3 class="menu-label"   data-i18n="autres">أخرى</h3>
+    <span><i class="fas fa-cogs"></i> <span class="supp" data-i18n="autres">autres</span></span>
+    <h3 class="menu-label"   data-i18n="autres">autres</h3>
     <i class="fas fa-chevron-right arrow"></i>
     <svg class="menu-outline" viewBox="0 0 235 48" preserveAspectRatio="none">
       <rect class="menu-rect" x="0" y="0" width="235" height="48" pathLength="100" />
     </svg>
   </div>
   <div id="autresMenu" class="submenu">
-    <a href="logout.php" class="logout"><i class="fas fa-sign-out-alt"></i> <span class="supp" data-i18n="logout">تسجيل الخروج</span></a>
+    <a href="login1.html" class="logout"><i class="fas fa-sign-out-alt"></i> <span class="supp" data-i18n="logout">logout</span></a>
+    <a href="home page.html" class="home"><i class="fa fa-home"></i> <span class="supp" data-i18n="home">home</span></a>
     
   </div>
 </div>
