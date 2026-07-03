@@ -1,0 +1,10 @@
+﻿.ssh/
+.docker/
+.aws/
+.gitconfig
+.claude.json
+.claude/
+AppData/
+NTUSER.DAT*
+*.log
+Cookies/
